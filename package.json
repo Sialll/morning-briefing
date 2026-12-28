@@ -1,0 +1,11 @@
+{
+  "name": "morning-briefing",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --no-warnings --test test/run-tests.mjs tests/*.mjs"
+  },
+  "dependencies": {
+    "@cloudflare/puppeteer": "3.0.0"
+  }
+}

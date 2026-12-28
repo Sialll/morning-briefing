@@ -1,0 +1,42 @@
+# Local Cloudflare settings and credentials
+.wrangler/
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+!.env.example
+!.dev.vars.example
+/wrangler.json
+/wrangler.jsonc
+/wrangler.toml
+/.secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*.p8
+
+# Local applications and the operator's workstation guide
+/*.command
+!/네이버 뉴스 연결.command
+/클라우드 브리핑 사용법.md
+
+# Generated files, downloads, logs and local databases
+node_modules/
+test/.build/
+test/.bundle/
+.coverage
+coverage/
+dist/
+__pycache__/
+*.py[cod]
+*.log
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.sql.gz
+*.zip
+.DS_Store
